@@ -1,0 +1,9 @@
+*.doc
+*.docx
+*.pdf
+*.odt
+*.bak
+*.zip
+~$*
+.env*
+private/
