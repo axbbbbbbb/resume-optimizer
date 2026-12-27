@@ -1,4 +1,4 @@
-# Resume Optimizer · 简历优化助手
+# Resume Optimizer · 简历优化助手（agent/大模型方向）
 
 面向技术岗位的中英文简历修改 Skill。把岗位要求对应到已有证据，写清个人贡献，保留真实的评测范围。
 
